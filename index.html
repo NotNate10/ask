@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f1e9" />
+    <meta
+      name="description"
+      content="A little Christmas question for Violet."
+    />
+    <title>A Little Question for Violet</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="snow snow-one" aria-hidden="true">✳</div>
+    <div class="snow snow-two" aria-hidden="true">✧</div>
+    <div class="snow snow-three" aria-hidden="true">❄</div>
+
+    <main class="page-shell">
+      <article class="letter-card" id="letter-card" aria-live="polite">
+        <div class="evergreen-mark" aria-hidden="true">
+          <span>✦</span><span>♥</span><span>✦</span>
+        </div>
+
+        <div class="question-view" id="question-view">
+          <p class="eyebrow">A Little Question</p>
+          <h1>Violet, Will you<br /><span>be my Girlfriend?</span></h1>
+          <p class="note"></p>
+
+          <div
+            class="button-zone"
+            id="button-zone"
+            aria-label="Choose your answer"
+          >
+            <button class="button button-yes" id="yes-button" type="button">
+              Yes, absolutely <span aria-hidden="true">♥</span>
+            </button>
+            <button class="button button-no" id="no-button" type="button">
+              No, thanks
+            </button>
+          </div>
+          <p class="hint" id="hint">
+            Psst… the “no” button is a little hard to catch.
+          </p>
+        </div>
+
+        <section class="accepted-view" id="accepted-view" hidden>
+          <div class="celebration-icon" aria-hidden="true">💌</div>
+          <p class="eyebrow">The best Christmas surprise 😊</p>
+          <h1>She said <span>yes!</span></h1>
+
+          <div class="love-note">
+            <span class="love-heart" aria-hidden="true">♥</span>
+            <p>I love you, Violet.</p>
+            <span class="christmas-greeting"
+              >Merry Christmas, my favorite person ✨</span
+            >
+          </div>
+          <p
+            class="share-status"
+            id="email-status"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </section>
+      </article>
+    </main>
+  </body>
+</html>
